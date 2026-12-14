@@ -20,7 +20,7 @@ AQUI = Path(__file__).resolve().parent
 
 
 def acha_biblioteca():
-    """$APRESENTACAO_BIBLIOTECA, a biblioteca/ do projeto atual (ou de uma pasta acima) a que o baixar_biblioteca.py instalou ou ~/apresentacao-biblioteca."""
+    """$APRESENTACAO_BIBLIOTECA, a biblioteca/ do projeto atual (ou de uma pasta acima), a que a skill pública baixou ou ~/apresentacao-biblioteca."""
     c = [Path(os.environ["APRESENTACAO_BIBLIOTECA"])] if os.environ.get("APRESENTACAO_BIBLIOTECA") else []
     c += [d / "biblioteca" for d in (Path.cwd(), *Path.cwd().parents, *AQUI.parents)]
     marca = Path.home() / ".claude/apresentacao/biblioteca.txt"
