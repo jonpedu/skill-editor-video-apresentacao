@@ -14,12 +14,12 @@ Tudo roda no seu computador. Há dois estilos: **gravação de tela** (cara de O
 
 **Jeito mais simples:** abra o Claude Code e mande:
 
-> Instale a skill deste repositório para mim: https://github.com/jonpedu/editor-video-apresentacao
+> Instale a skill deste repositório para mim: https://github.com/jonpedu/skill-editor-video-apresentacao
 
 **Como plugin** (recebe atualizações), no Claude Code:
 
 ```
-/plugin marketplace add jonpedu/editor-video-apresentacao
+/plugin marketplace add jonpedu/skill-editor-video-apresentacao
 /plugin install editor-video-apresentacao@jonpedu
 ```
 
