@@ -1,4 +1,4 @@
-# Editor de vídeo de apresentação: edite seu vídeo de apresentação com o Claude Code
+# Editor de vídeo de apresentação, para o Claude Code
 
 Você grava a câmera e a tela, aponta a pasta e pede *"edita meu vídeo do trabalho"*. A skill ensina o Claude a:
 
@@ -39,7 +39,7 @@ Se preferir, peça ao Claude: *"prepare a skill editor-video-apresentacao nesta 
 
 ## Biblioteca de efeitos (opcional)
 
-Sons, trilhas com licença livre, ícones e fontes: **[baixar no Google Drive](LINK-DO-DRIVE)**
+Sons, trilhas com licença livre, ícones e fontes: **link do Google Drive em breve**
 
 Descompacte em `~/apresentacao-biblioteca` (no Windows, `C:\Users\<você>\apresentacao-biblioteca`), de modo que exista `apresentacao-biblioteca/elementos`. Para guardar em outro lugar, crie a variável de ambiente `APRESENTACAO_BIBLIOTECA` com o caminho. As licenças estão no `LEIA-ME.md` dela. A skill funciona sem a biblioteca.
 
