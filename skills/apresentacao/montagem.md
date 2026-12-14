@@ -4,6 +4,7 @@
 
 | Script | Para quê |
 | --- | --- |
+| `layouts.py` | folha com os 3 layouts numerados, feita com as gravações da pessoa (`briefing.md`) |
 | `decupar.py preparar` | cópia de trabalho com taxa constante + `.wav`; gira (`--girar`) e desespelha (`--espelhar`) |
 | `decupar.py folha` | folhas de contato com o tempo em cada quadro; `--so-mudou` pula a tela parada |
 | `transcrever.py` | fala em texto, com o tempo de cada palavra |

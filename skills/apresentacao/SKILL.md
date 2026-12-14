@@ -14,6 +14,7 @@ Scripts em `${CLAUDE_SKILL_DIR}/scripts/`. Nos comandos desta skill, `S` é essa
 | Arquivo | Quando ler |
 | --- | --- |
 | `gostos.md` | **sempre, antes de montar**: preferências padrão e onde ficam as da pessoa |
+| `briefing.md` | **no começo de todo vídeo novo**: mostrar os 3 layouts e fazer as perguntas de clicar |
 | `montagem.md` | decupar, cortar a fala, sincronizar e renderizar |
 | `animacoes.md` | criar animação que explica o projeto (abertura, mecanismo, final) |
 | `estilos/gravacao-de-tela.md` | vertente padrão: layouts, medidas, doses |
@@ -36,7 +37,7 @@ Rode `py S/preparar.py`. Ele confere Python, ffmpeg, pacotes e a biblioteca, e d
 | Trilha | opcional, bem baixa | sim, com ducking |
 | **A tela** | **grande, inteira e viva** | **grande, inteira e viva: isto não muda** |
 
-Pergunte só quando o destino não estiver claro.
+Quem escolhe é a pessoa, entre os 3 layouts numerados do `briefing.md`: 1 e 2 são "gravação de tela", 3 é "profissional".
 
 ## Regras de ouro
 
@@ -56,14 +57,15 @@ Pergunte só quando o destino não estiver claro.
 ## Fluxo
 
 1. **Conferir o pacote:** câmera, gravação de tela, clipes, enunciado (tempo e itens obrigatórios), nomes da equipe. Procure **dados sensíveis na tela**: senha, e-mail, conversa, pasta pessoal.
-2. **Preparar e transcrever** (`montagem.md`, 1 e 2).
-3. **Decupar a tela e a fala:** o que existe, em que tempo, qual a melhor tomada.
-4. **Montar a fala primeiro**; só então casar a tela com ela.
-5. **Escolher o que merece animação** (`animacoes.md`): quase sempre a abertura, e o ponto mais difícil de entender.
-6. **Montar a tela, os layouts e os destaques**; rodar `conferir` e a folha `quadros`.
-7. **Mostrar a folha de quadros** no primeiro vídeo de cada pessoa, antes do render completo.
-8. **Renderizar, mixar e conferir o arquivo final.**
-9. **Entregar** (`entrega.md`). Devolutiva: refazer **só o trecho** tocado e anotar o gosto novo (`gostos.md`).
+2. **Briefing** (`briefing.md`): mostre a folha com os layouts 1, 2 e 3, feita com a gravação da pessoa, e faça as perguntas de clicar. **Não comece a montar sem isso.**
+3. **Preparar e transcrever** (`montagem.md`, 1 e 2).
+4. **Decupar a tela e a fala:** o que existe, em que tempo, qual a melhor tomada.
+5. **Montar a fala primeiro**; só então casar a tela com ela.
+6. **Escolher o que merece animação** (`animacoes.md`): quase sempre a abertura, e o ponto mais difícil de entender.
+7. **Montar a tela, os layouts e os destaques**; rodar `conferir` e a folha `quadros`.
+8. **Mostrar a folha de quadros** no primeiro vídeo de cada pessoa, antes do render completo.
+9. **Renderizar, mixar e conferir o arquivo final.**
+10. **Entregar** (`entrega.md`). Devolutiva: refazer **só o trecho** tocado e anotar o gosto novo (`gostos.md`).
 
 Mantenha um `00-estado.md` na pasta de trabalho (versão, decisões, próximo passo): o vídeo leva mais de uma conversa.
 

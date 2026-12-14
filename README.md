@@ -49,7 +49,7 @@ Deixe numa pasta a gravação da câmera e a da tela (e o enunciado, se houver) 
 
 > Edite meu vídeo de apresentação. As gravações estão em `C:\trabalho\gravações`. O limite é 5 minutos e a equipe é…
 
-O Claude mostra uma folha de quadros antes de renderizar. Diga do que gostou e do que não gostou: ele guarda os seus gostos em `~/.claude/apresentacao/meus-gostos.md` e usa no próximo vídeo.
+Ele começa mostrando **3 layouts montados com a sua própria gravação**, para você escolher 1, 2 ou 3, e faz algumas perguntas de clicar (destino, duração, animações, trilha). Depois edita e mostra uma folha de quadros antes de renderizar. Diga do que gostou e do que não gostou: ele guarda os seus gostos em `~/.claude/apresentacao/meus-gostos.md` e usa no próximo vídeo.
 
 **Dicas de gravação:** fale perto do microfone, faça uma pausa de 1 segundo quando errar e repita a frase inteira, feche abas e notificações pessoais.
 
