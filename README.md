@@ -1,4 +1,4 @@
-# apresentacao: edite seu vídeo de apresentação com o Claude Code
+# Editor de vídeo de apresentação: edite seu vídeo de apresentação com o Claude Code
 
 Você grava a câmera e a tela, aponta a pasta e pede *"edita meu vídeo do trabalho"*. A skill ensina o Claude a:
 
@@ -14,16 +14,16 @@ Tudo roda no seu computador. Há dois estilos: **gravação de tela** (cara de O
 
 **Jeito mais simples:** abra o Claude Code e mande:
 
-> Instale a skill deste repositório para mim: https://github.com/jonpedu/skill-apresentacao
+> Instale a skill deste repositório para mim: https://github.com/jonpedu/editor-video-apresentacao
 
 **Como plugin** (recebe atualizações), no Claude Code:
 
 ```
-/plugin marketplace add jonpedu/skill-apresentacao
-/plugin install apresentacao@jonpedu
+/plugin marketplace add jonpedu/editor-video-apresentacao
+/plugin install editor-video-apresentacao@jonpedu
 ```
 
-**À mão:** copie a pasta `skills/apresentacao` para `~/.claude/skills/` (no Windows, `C:\Users\<você>\.claude\skills\`).
+**À mão:** copie a pasta `skills/editor-video-apresentacao` para `~/.claude/skills/` (no Windows, `C:\Users\<você>\.claude\skills\`).
 
 Depois abra uma conversa nova.
 
@@ -35,7 +35,7 @@ Depois abra uma conversa nova.
 | ffmpeg | `winget install Gyan.FFmpeg` | `brew install ffmpeg` | `apt install ffmpeg` |
 | Pacotes | `py -m pip install -r requirements.txt` | `python3 -m pip install -r requirements.txt` | igual ao macOS |
 
-Se preferir, peça ao Claude: *"prepare a skill apresentacao nesta máquina"*. Foi testada no Windows 11; nos outros sistemas, ainda não.
+Se preferir, peça ao Claude: *"prepare a skill editor-video-apresentacao nesta máquina"*. Foi testada no Windows 11; nos outros sistemas, ainda não.
 
 ## Biblioteca de efeitos (opcional)
 

@@ -1,4 +1,4 @@
-"""Prepara e decupa as gravações de um vídeo de apresentação (skill `apresentacao`, montagem.md).
+"""Prepara e decupa as gravações de um vídeo de apresentação (skill `editor-video-apresentacao`, montagem.md).
 
   py decupar.py preparar <gravacao> <saida.mp4> [--altura 1280] [--girar 90] [--espelhar]
       Cópia de trabalho com taxa constante (30 qps) e quadro-chave a cada 1 s + <saida>.wav (48 kHz mono).

@@ -1,9 +1,9 @@
 {
-  "name": "apresentacao",
+  "name": "editor-video-apresentacao",
   "version": "1.0.0",
   "description": "Edita vídeos de apresentação com a sua câmera e a gravação de tela: corte da fala, sincronia com a tela, destaques, animações que explicam o projeto, trilha e mixagem.",
   "author": { "name": "jonpedu" },
-  "repository": "https://github.com/jonpedu/skill-apresentacao",
+  "repository": "https://github.com/jonpedu/editor-video-apresentacao",
   "license": "MIT",
   "keywords": ["video", "apresentacao", "obs", "youtube", "ffmpeg", "animacao"]
 }

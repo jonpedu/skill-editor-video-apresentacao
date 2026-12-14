@@ -1,4 +1,4 @@
-"""Edição da fala de um vídeo de apresentação: todo corte cai numa pausa real, nunca no meio da fala (skill `apresentacao`).
+"""Edição da fala de um vídeo de apresentação: todo corte cai numa pausa real, nunca no meio da fala (skill `editor-video-apresentacao`).
 
   py fala.py pausas <voz.wav> [...]
       Mede os silêncios pelo som (não pela transcrição, que erra ~0,1–0,3 s) e grava <voz>.pausas.json.

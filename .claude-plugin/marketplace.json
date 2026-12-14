@@ -4,7 +4,7 @@
   "owner": { "name": "jonpedu" },
   "plugins": [
     {
-      "name": "apresentacao",
+      "name": "editor-video-apresentacao",
       "source": "./",
       "description": "Edita vídeos de apresentação: câmera + gravação de tela, com animações que explicam o projeto."
     }

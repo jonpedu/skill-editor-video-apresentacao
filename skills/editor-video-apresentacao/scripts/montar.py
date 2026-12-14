@@ -1,4 +1,4 @@
-"""Monta o vídeo de apresentação: gravação de tela + câmera + cartões, guiado pelas palavras da fala (skill `apresentacao`).
+"""Monta o vídeo de apresentação: gravação de tela + câmera + cartões, guiado pelas palavras da fala (skill `editor-video-apresentacao`).
 
   py montar.py <montagem.py> conferir               regras da skill medidas na montagem (zoom, cortes, pausas…)
   py montar.py <montagem.py> quadros <folha.jpg> [t1,t2,…]   dois quadros por frase (ou nos tempos dados): folha de sincronia

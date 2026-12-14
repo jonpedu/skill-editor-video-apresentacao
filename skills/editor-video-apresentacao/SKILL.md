@@ -1,5 +1,5 @@
 ---
-name: apresentacao
+name: editor-video-apresentacao
 description: Edita vídeos de apresentação — a câmera da pessoa falando junto com a gravação de tela (OBS, simulador, código, esquemático, planilha, software), em 16:9 para YouTube. Serve para trabalho de faculdade, projeto técnico, tutorial, portfólio ou demonstração para cliente. Use quando o usuário pedir para editar, cortar, sincronizar ou ajustar um vídeo com a própria câmera e a tela do PC, ou pedir animações que expliquem o projeto dele, mesmo que diga só "edita meu vídeo do trabalho". Tem duas vertentes, gravação de tela (padrão) e profissional.
 ---
 
