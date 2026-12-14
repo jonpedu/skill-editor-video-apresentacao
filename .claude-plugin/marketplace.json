@@ -1,0 +1,12 @@
+{
+  "name": "jonpedu",
+  "description": "Skills de edição de vídeo para o Claude Code",
+  "owner": { "name": "jonpedu" },
+  "plugins": [
+    {
+      "name": "apresentacao",
+      "source": "./",
+      "description": "Edita vídeos de apresentação: câmera + gravação de tela, com animações que explicam o projeto."
+    }
+  ]
+}

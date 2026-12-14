@@ -1,0 +1,17 @@
+# O roteiro da fala já editada. Copie para a pasta de trabalho do vídeo como fala.txt.
+# Uma linha por IDEIA completa:  id | pessoa | início | fim | respiro
+#   início e fim em segundos da gravação (da transcrição); o corte cai sozinho no silêncio mais próximo
+#   respiro = silêncio real depois da frase (0.25 a 0.40; 0.6 antes de mudar de assunto). Nunca menos de 0.2
+#   pessoa "-" = silêncio: abertura, cartela de capítulo, demonstração sem fala (a coluna fim é a duração)
+# A ordem é livre: dá para colar um trecho gravado no fim no lugar certo, ou juntar dois pedaços de uma frase.
+@cam     trabalho/camera.wav
+@colega  trabalho/colega.wav
+abre     | -      | 0      | 3.0    | 0
+ola      | cam    | 39.4   | 47.6   | 0.35
+cap1     | -      | 0      | 1.8    | 0
+fonte    | cam    | 107.7  | 116.9  | 0.30
+demo     | cam    | 160.0  | 171.5  | 0.60
+cap2     | -      | 0      | 1.8    | 0
+setup    | cam    | 289.9  | 296.4  | 0.30
+ladder   | colega | 12.0   | 31.0   | 0.40
+fim      | cam    | 700.0  | 706.0  | 0.80
