@@ -39,9 +39,14 @@ Se preferir, peça ao Claude: *"prepare a skill editor-video-apresentacao nesta 
 
 ## Biblioteca de efeitos (opcional)
 
-Sons, trilhas com licença livre, ícones e fontes: **link do Google Drive em breve**
+Peça ao Claude: *"baixe a biblioteca da skill"*. Ele baixa e põe no lugar certo. Para baixar à mão: **[pasta no Google Drive](https://drive.google.com/drive/folders/18mAfBLsbgr5WmI9e_f0PxcBQLELY131q)**.
 
-Descompacte em `~/apresentacao-biblioteca` (no Windows, `C:\Users\<você>\apresentacao-biblioteca`), de modo que exista `apresentacao-biblioteca/elementos`. Para guardar em outro lugar, crie a variável de ambiente `APRESENTACAO_BIBLIOTECA` com o caminho. As licenças estão no `LEIA-ME.md` dela. A skill funciona sem a biblioteca.
+| Arquivo | O que tem | Licença |
+| --- | --- | --- |
+| `biblioteca-livre.zip` (58 MB) | ícones, fontes, sons sintetizados, 17 trilhas | livre; as trilhas de Kevin MacLeod pedem crédito na descrição |
+| `efeitos-do-pack.zip` (637 MB) | transições, luzes, partículas, fundos animados, texturas, sons reais | **não verificada**: vem de um pack que não informa os autores. Evite em vídeo comercial. É autor de algum item e quer que saia? Abra uma *issue* |
+
+À mão, descompacte os dois no mesmo lugar, de modo que exista `apresentacao-biblioteca/elementos` na sua pasta de usuário (Windows: `C:\Users\<você>\apresentacao-biblioteca`). A skill funciona sem a biblioteca.
 
 ## Usar
 

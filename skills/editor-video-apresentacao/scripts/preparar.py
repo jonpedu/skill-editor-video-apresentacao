@@ -22,7 +22,7 @@ if {"numpy", "opencv-python", "Pillow"} & set(falta):
     sys.exit(1)
 import montar
 tem = (montar.BIB / "elementos").is_dir()
-print(("ok     biblioteca em " if tem else "opcional  biblioteca não encontrada; para usar, descompacte em ") + str(montar.BIB))
+print(("ok     biblioteca em " if tem else "opcional  sem biblioteca de efeitos; para instalar: baixar_biblioteca.py  ") + (str(montar.BIB) if tem else ""))
 g = Path(os.path.expanduser("~/.claude/apresentacao/meus-gostos.md"))
 print("ok     gostos em " + str(g) if g.exists() else "opcional  sem gostos da pessoa ainda (gostos.md diz como criar)")
 print("\nTudo pronto." if not falta else "\nFalta: " + ", ".join(falta))

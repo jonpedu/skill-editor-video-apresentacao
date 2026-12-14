@@ -1,6 +1,6 @@
 {
   "name": "editor-video-apresentacao",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Edita vídeos de apresentação com a sua câmera e a gravação de tela: corte da fala, sincronia com a tela, destaques, animações que explicam o projeto, trilha e mixagem.",
   "author": { "name": "jonpedu" },
   "repository": "https://github.com/jonpedu/skill-editor-video-apresentacao",

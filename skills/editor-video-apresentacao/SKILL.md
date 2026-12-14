@@ -24,7 +24,7 @@ Scripts em `${CLAUDE_SKILL_DIR}/scripts/`. Nos comandos desta skill, `S` é essa
 
 ## Primeira vez nesta máquina
 
-Rode `py S/preparar.py`. Ele confere Python, ffmpeg, pacotes e a biblioteca, e diz o que falta. Instale só com o ok da pessoa. A skill funciona **sem** a biblioteca; com ela, ganha fundos animados, máscaras, sons e trilhas.
+Rode `py S/preparar.py`. Ele confere Python, ffmpeg, pacotes e a biblioteca, e diz o que falta. Instale só com o ok da pessoa. Sem a biblioteca a skill funciona, mas fica sem fundos animados, máscaras, sons e trilhas: **ofereça baixar** (`biblioteca.md`), dizendo o tamanho, e só baixe com o ok.
 
 ## Escolher a vertente
 
